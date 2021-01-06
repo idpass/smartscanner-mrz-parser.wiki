@@ -4,5 +4,5 @@
 
 ### Table of Contents
 
-- [Building from source](https://github.com/idpass/smartscanner-mrz-parser/wiki/Building-from-source)
 - [API Reference](https://github.com/idpass/smartscanner-mrz-parser/wiki/API-Reference)
+- [Building from source](https://github.com/idpass/smartscanner-mrz-parser/wiki/Building-from-source)
