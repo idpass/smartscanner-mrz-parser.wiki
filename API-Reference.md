@@ -11,9 +11,9 @@
     - [`nameToMrz`](#mrzparsernametomrz)
 
 - [`MrzRecord`](#mrzrecord)
-  - [Properties](#mrzrecordinstanceproperties)
-  - [Methods](#mrzrecordinstancemethods)
-  - [Subclasses](#mrzrecordsubclasses)
+  - [Properties](#mrzrecord-instance-properties)
+  - [Methods](#mrzrecord-instance-methods)
+  - [Subclasses](#mrzrecord-subclasses)
 
 -----
 
